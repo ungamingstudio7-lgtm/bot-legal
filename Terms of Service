@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Terms of Service - [ungaming studio fivem]</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 40px; line-height: 1.6; color: #222; }
+    h1 { color: #333; }
+  </style>
+</head>
+<body>
+  <h1>Terms of Service for [ungaming studio fivem]</h1>
+  <p><em>Last Updated: [25/09/2025]</em></p>
+
+  <h2>1. Acceptance of Terms</h2>
+  <p>By inviting and using [Your Bot Name] ("the Bot"), you agree to these Terms. If you do not agree, you may not use the Bot.</p>
+
+  <h2>2. Eligibility</h2>
+  <ul>
+    <li>You must comply with Discord’s <a href="https://discord.com/terms">Terms of Service</a> and <a href="https://discord.com/guidelines">Community Guidelines</a>.</li>
+    <li>Server owners are responsible for how the Bot is used in their communities.</li>
+  </ul>
+
+  <h2>3. Use of the Bot</h2>
+  <p>You agree not to use the Bot for:</p>
+  <ul>
+    <li>Illegal, harmful, or abusive purposes.</li>
+    <li>Violating Discord’s rules or applicable laws.</li>
+    <li>Spamming, harassment, or malicious activity.</li>
+  </ul>
+
+  <h2>4. Availability</h2>
+  <p>The Bot is provided "as is" with no guarantees about uptime or features. We may change or remove features without notice.</p>
+
+  <h2>5. Limitation of Liability</h2>
+  <p>We are not responsible for damages, losses, or issues that may occur from using the Bot. Use at your own risk.</p>
+
+  <h2>6. Termination</h2>
+  <p>We may restrict or remove access if Terms are violated, required by Discord, or for security/legal reasons. You may stop using the Bot at any time by removing it.</p>
+
+  <h2>7. Changes to Terms</h2>
+  <p>We may update these Terms. Updates are effective once posted. Continued use of the Bot means acceptance of updated Terms.</p>
+
+  <h2>8. Contact</h2>
+  <p>For questions, contact us at:<br>
+  Discord: [Your Discord Tag or Support Server Invite]<br>
+  Email: [Your Email Address]</p>
+</body>
+</html>
