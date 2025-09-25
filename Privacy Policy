@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy - [Your Bot Name]</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 40px; line-height: 1.6; color: #222; }
+    h1 { color: #333; }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy for [ungaming studio fivem]</h1>
+  <p><em>Last Updated: [25/09/2025]</em></p>
+
+  <h2>1. Introduction</h2>
+  <p>ungaming studio fivembot] ("the Bot") is a Discord bot created to provide [brief description]. We respect your privacy and are committed to protecting your data.</p>
+
+  <h2>2. Information We Collect</h2>
+  <ul>
+    <li><strong>Discord User Data</strong>: User IDs, usernames, or server IDs when necessary.</li>
+    <li><strong>Server Settings</strong>: Configuration data (prefixes, roles, permissions).</li>
+    <li><strong>Messages/Content</strong>: Only if required for features (e.g., moderation logs).</li>
+  </ul>
+  <p>The Bot does <strong>not</strong> collect personal info such as emails, passwords, or payment details.</p>
+
+  <h2>3. How We Use the Information</h2>
+  <ul>
+    <li>Provide bot features and functionality.</li>
+    <li>Save server configurations and preferences.</li>
+    <li>Improve performance and fix bugs.</li>
+  </ul>
+
+  <h2>4. Data Sharing</h2>
+  <p>We do <strong>not</strong> share or sell data to third parties. Access is limited to the bot owner(s) or if required by law/Discord ToS.</p>
+
+  <h2>5. Data Storage & Retention</h2>
+  <p>Data is stored securely and kept only as long as necessary. Users/admins may request deletion by contacting us.</p>
+
+  <h2>6. Your Rights</h2>
+  <ul>
+    <li>Request to know what data is stored.</li>
+    <li>Request data deletion.</li>
+    <li>Stop using the Bot anytime by removing it from your server.</li>
+  </ul>
+
+  <h2>7. Contact</h2>
+  <p>For questions, contact us at:<br>
+  Discord: [ungamingtamil]<br>
+  Email: [ungamingtamilyt@gmail.com]</p>
+</body>
+</html>
